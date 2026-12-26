@@ -9,6 +9,12 @@
 <body>
   <main class="container">
     <h1>Gestion des étudiants</h1>
+    <form id="student-form">
+      <input type="text" id="nom" placeholder="Nom" required>
+      <input type="text" id="prenom" placeholder="Prénom" required>
+      <input type="email" id="email" placeholder="Adresse e-mail" required>
+      <button type="submit">Ajouter</button>
+    </form>
     <table>
       <thead><tr><th>Nom</th><th>Prénom</th></tr></thead>
       <tbody id="student-list"></tbody>
